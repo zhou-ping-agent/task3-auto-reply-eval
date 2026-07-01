@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Duplicate folder created during local setup; keep the repository root clean.
+task3_eval/
